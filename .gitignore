@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+credentials.json
+
+# Outros
+.DS_Store
